@@ -53,6 +53,13 @@
 }
 
 .ant-picker {
+  border-color: var(--stroke-neutral-trans-3);
+  &:not(.ant-picker-disabled):hover {
+    border-color: var(--stroke-neutral-trans-4);
+  }
+  &.ant-picker-focused:not(.ant-picker-disabled) {
+    border-color: var(--stroke-outstanding-base);
+  }
   &.ant-picker-disabled {
     background: var(--fill-neutral-trans-3);
     border-color: var(--stroke-neutral-trans-2);

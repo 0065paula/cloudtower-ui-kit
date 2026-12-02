@@ -90,6 +90,26 @@ describe("InputGroup h5_css", () => {
         }
 
         &.ant-select {
+          &:not(.ant-select-borderless):not(.ant-select-disabled)
+            .ant-select-selector {
+            border-color: var(--stroke-neutral-trans-3);
+          }
+
+          &.ant-select-disabled {
+            cursor: not-allowed;
+
+            .ant-select-selector {
+              background: var(--fill-neutral-trans-3);
+              border-color: transparent;
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+            }
+
+            .ant-select-selection-placeholder {
+              color: var(--text-neutral-quaternary);
+            }
+          }
+
           &.ant-select-single {
             width: 100%;
             &[data-size="small"] {
@@ -99,8 +119,8 @@ describe("InputGroup h5_css", () => {
             }
             &[data-size="large"] {
             }
-            color: var(--gray-gray-80);
-            border-color: var(--stroke-neutral-trans-2);
+            color: var(--text-neutral-primary);
+            border-color: var(--stroke-neutral-trans-3);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
@@ -151,8 +171,9 @@ describe("InputGroup h5_css", () => {
 
             &.ant-select-disabled .ant-select-selector {
               background: var(--fill-neutral-trans-3);
-              border-color: var(--stroke-neutral-trans-3);
-              cursor: "not-allowed";
+              border-color: transparent;
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
             }
           }
           &.select-error:not(.ant-select-disabled) {
@@ -248,7 +269,7 @@ describe("InputGroup h5_css", () => {
         &.ant-input {
           padding: 5px 12px;
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
@@ -312,8 +333,14 @@ describe("InputGroup h5_css", () => {
         &.ant-input-number[disabled],
         &.ant-input-number.ant-input-number-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
-          border-color: var(--stroke-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          box-shadow: none;
+          cursor: not-allowed;
+
+          &::placeholder {
+            color: var(--text-neutral-quaternary);
+          }
         }
 
         &.ant-input-affix-wrapper {
@@ -321,7 +348,7 @@ describe("InputGroup h5_css", () => {
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -384,8 +411,19 @@ describe("InputGroup h5_css", () => {
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
-          border-color: var(--stroke-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          box-shadow: none;
+          cursor: not-allowed;
+
+          > .ant-input {
+            color: var(--text-neutral-tertiary);
+            cursor: not-allowed;
+
+            &::placeholder {
+              color: var(--text-neutral-quaternary);
+            }
+          }
         }
 
         @at-root {

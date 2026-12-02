@@ -15,7 +15,7 @@ declare module "recharts" {
 
   export interface RadialBarProps {
     stackId?: string;
-    background?: boolean;
+    background?: boolean | { fill?: string; [key: string]: unknown };
     dataKey: string | number;
   }
 }

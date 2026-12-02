@@ -41,6 +41,26 @@ describe("FieldsEnum h5_css", () => {
         }
 
         &.ant-select {
+          &:not(.ant-select-borderless):not(.ant-select-disabled)
+            .ant-select-selector {
+            border-color: var(--stroke-neutral-trans-3);
+          }
+
+          &.ant-select-disabled {
+            cursor: not-allowed;
+
+            .ant-select-selector {
+              background: var(--fill-neutral-trans-3);
+              border-color: transparent;
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+            }
+
+            .ant-select-selection-placeholder {
+              color: var(--text-neutral-quaternary);
+            }
+          }
+
           &.ant-select-single {
             width: 100%;
             &[data-size="small"] {
@@ -50,8 +70,8 @@ describe("FieldsEnum h5_css", () => {
             }
             &[data-size="large"] {
             }
-            color: var(--gray-gray-80);
-            border-color: var(--stroke-neutral-trans-2);
+            color: var(--text-neutral-primary);
+            border-color: var(--stroke-neutral-trans-3);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
@@ -102,8 +122,9 @@ describe("FieldsEnum h5_css", () => {
 
             &.ant-select-disabled .ant-select-selector {
               background: var(--fill-neutral-trans-3);
-              border-color: var(--stroke-neutral-trans-3);
-              cursor: "not-allowed";
+              border-color: transparent;
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
             }
           }
           &.select-error:not(.ant-select-disabled) {
@@ -240,6 +261,26 @@ describe("FieldsEnum h5_css", () => {
         }
 
         &.ant-select {
+          &:not(.ant-select-borderless):not(.ant-select-disabled)
+            .ant-select-selector {
+            border-color: var(--stroke-neutral-trans-3);
+          }
+
+          &.ant-select-disabled {
+            cursor: not-allowed;
+
+            .ant-select-selector {
+              background: var(--fill-neutral-trans-3);
+              border-color: transparent;
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+            }
+
+            .ant-select-selection-placeholder {
+              color: var(--text-neutral-quaternary);
+            }
+          }
+
           &.ant-select-single {
             width: 100%;
             &[data-size="small"] {
@@ -249,8 +290,8 @@ describe("FieldsEnum h5_css", () => {
             }
             &[data-size="large"] {
             }
-            color: var(--gray-gray-80);
-            border-color: var(--stroke-neutral-trans-2);
+            color: var(--text-neutral-primary);
+            border-color: var(--stroke-neutral-trans-3);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
@@ -301,8 +342,9 @@ describe("FieldsEnum h5_css", () => {
 
             &.ant-select-disabled .ant-select-selector {
               background: var(--fill-neutral-trans-3);
-              border-color: var(--stroke-neutral-trans-3);
-              cursor: "not-allowed";
+              border-color: transparent;
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
             }
           }
           &.select-error:not(.ant-select-disabled) {
@@ -439,6 +481,26 @@ describe("FieldsEnum h5_css", () => {
         }
 
         &.ant-select {
+          &:not(.ant-select-borderless):not(.ant-select-disabled)
+            .ant-select-selector {
+            border-color: var(--stroke-neutral-trans-3);
+          }
+
+          &.ant-select-disabled {
+            cursor: not-allowed;
+
+            .ant-select-selector {
+              background: var(--fill-neutral-trans-3);
+              border-color: transparent;
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
+            }
+
+            .ant-select-selection-placeholder {
+              color: var(--text-neutral-quaternary);
+            }
+          }
+
           &.ant-select-single {
             width: 100%;
             &[data-size="small"] {
@@ -448,8 +510,8 @@ describe("FieldsEnum h5_css", () => {
             }
             &[data-size="large"] {
             }
-            color: var(--gray-gray-80);
-            border-color: var(--stroke-neutral-trans-2);
+            color: var(--text-neutral-primary);
+            border-color: var(--stroke-neutral-trans-3);
             transition:
               border 160ms ease 8ms,
               box-shadow 160ms ease 8ms;
@@ -500,8 +562,9 @@ describe("FieldsEnum h5_css", () => {
 
             &.ant-select-disabled .ant-select-selector {
               background: var(--fill-neutral-trans-3);
-              border-color: var(--stroke-neutral-trans-3);
-              cursor: "not-allowed";
+              border-color: transparent;
+              color: var(--text-neutral-tertiary);
+              cursor: not-allowed;
             }
           }
           &.select-error:not(.ant-select-disabled) {

@@ -37,8 +37,21 @@ describe("SwitchWithText", () => {
           height: 24px;
           background: var(--fill-neutral-trans-5);
           overflow: hidden;
+
           &:focus {
-            box-shadow: 0 0 0 2px var(--stroke-neutral-trans-1);
+            box-shadow: none;
+          }
+
+          &:not(.ant-switch-disabled) {
+            &:not(.ant-switch-checked):hover {
+              background: var(--gray-gray-a60-6);
+            }
+
+            &:focus-visible {
+              outline: 2px solid var(--stroke-outstanding-base);
+              outline-offset: 2px;
+              box-shadow: none;
+            }
           }
         }
         &.ant-switch-small {
@@ -73,7 +86,15 @@ describe("SwitchWithText", () => {
         }
 
         &.ant-switch-checked {
-          background-color: var(--fill-positive-base);
+          background-color: var(--fill-positive-indicator);
+
+          &:not(.ant-switch-disabled):hover {
+            background-color: var(--fill-positive-dark);
+
+            :root[data-theme="dark"] & {
+              background-color: var(--fill-positive-bright);
+            }
+          }
         }
         &.ant-switch-checked .ant-switch-handle {
           left: calc(100% - 20px - 2px);
@@ -83,6 +104,42 @@ describe("SwitchWithText", () => {
         }
         &.ant-switch-large.ant-switch-checked .ant-switch-handle {
           left: calc(100% - 28px - 2px);
+        }
+
+        &.ant-switch-disabled {
+          opacity: 1;
+          cursor: not-allowed;
+          transition: none;
+          border: none;
+          background: var(--fill-neutral-opaque-3);
+
+          &:focus,
+          &:focus-visible {
+            outline: none;
+            box-shadow: none;
+          }
+
+          .ant-switch-handle::before {
+            background-color: var(--fill-neutral-opaque-6);
+            box-shadow: none;
+            transition: none;
+          }
+
+          &.ant-switch-checked {
+            background-color: color-mix(
+              in srgb,
+              var(--fill-positive-indicator) 35%,
+              transparent
+            );
+
+            :root[data-theme="dark"] & {
+              background-color: color-mix(
+                in srgb,
+                var(--fill-positive-indicator) 25%,
+                transparent
+              );
+            }
+          }
         }
       ,switch,ant-switch-checked
             role=switch

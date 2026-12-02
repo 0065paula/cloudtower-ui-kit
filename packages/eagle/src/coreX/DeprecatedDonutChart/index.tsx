@@ -33,7 +33,7 @@ const DeprecatedDonutChart: React.FC<DeprecatedIDonutChartProps> = ({
     <PolarAngleAxis type="number" domain={[0, 1]} radiusAxisId={0} />
     <RadialBar
       isAnimationActive={false}
-      background
+      background={{ fill: "var(--fill-neutral-opaque-4)" }}
       dataKey={dataKey}
       radiusAxisId={0}
     />

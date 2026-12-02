@@ -18,7 +18,7 @@ describe("Input h5_css", () => {
         &.ant-input {
           padding: 5px 12px;
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
@@ -82,8 +82,14 @@ describe("Input h5_css", () => {
         &.ant-input-number[disabled],
         &.ant-input-number.ant-input-number-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
-          border-color: var(--stroke-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          box-shadow: none;
+          cursor: not-allowed;
+
+          &::placeholder {
+            color: var(--text-neutral-quaternary);
+          }
         }
 
         &.ant-input-affix-wrapper {
@@ -91,7 +97,7 @@ describe("Input h5_css", () => {
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -154,8 +160,19 @@ describe("Input h5_css", () => {
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
-          border-color: var(--stroke-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          box-shadow: none;
+          cursor: not-allowed;
+
+          > .ant-input {
+            color: var(--text-neutral-tertiary);
+            cursor: not-allowed;
+
+            &::placeholder {
+              color: var(--text-neutral-quaternary);
+            }
+          }
         }
 
         @at-root {
@@ -215,7 +232,7 @@ describe("Input h5_css", () => {
         &.ant-input {
           padding: 5px 12px;
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
@@ -279,8 +296,14 @@ describe("Input h5_css", () => {
         &.ant-input-number[disabled],
         &.ant-input-number.ant-input-number-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
-          border-color: var(--stroke-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          box-shadow: none;
+          cursor: not-allowed;
+
+          &::placeholder {
+            color: var(--text-neutral-quaternary);
+          }
         }
 
         &.ant-input-affix-wrapper {
@@ -288,7 +311,7 @@ describe("Input h5_css", () => {
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -351,8 +374,19 @@ describe("Input h5_css", () => {
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
-          border-color: var(--stroke-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          box-shadow: none;
+          cursor: not-allowed;
+
+          > .ant-input {
+            color: var(--text-neutral-tertiary);
+            cursor: not-allowed;
+
+            &::placeholder {
+              color: var(--text-neutral-quaternary);
+            }
+          }
         }
 
         @at-root {
@@ -412,7 +446,7 @@ describe("Input h5_css", () => {
         &.ant-input {
           padding: 5px 12px;
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           transition:
@@ -476,8 +510,14 @@ describe("Input h5_css", () => {
         &.ant-input-number[disabled],
         &.ant-input-number.ant-input-number-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
-          border-color: var(--stroke-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          box-shadow: none;
+          cursor: not-allowed;
+
+          &::placeholder {
+            color: var(--text-neutral-quaternary);
+          }
         }
 
         &.ant-input-affix-wrapper {
@@ -485,7 +525,7 @@ describe("Input h5_css", () => {
           border-radius: 6px;
           border-color: var(--stroke-neutral-trans-3);
           line-height: 20px;
-          color: var(--gray-gray-80);
+          color: var(--text-neutral-primary);
           transition:
             height 240ms ease 8ms,
             border 160ms ease 8ms,
@@ -548,8 +588,19 @@ describe("Input h5_css", () => {
 
         &.ant-input-affix-wrapper.ant-input-affix-wrapper-disabled {
           background: var(--fill-neutral-trans-3);
-          color: rgba(0, 21, 64, 0.3);
-          border-color: var(--stroke-neutral-trans-3);
+          color: var(--text-neutral-tertiary);
+          border-color: transparent;
+          box-shadow: none;
+          cursor: not-allowed;
+
+          > .ant-input {
+            color: var(--text-neutral-tertiary);
+            cursor: not-allowed;
+
+            &::placeholder {
+              color: var(--text-neutral-quaternary);
+            }
+          }
         }
 
         @at-root {
