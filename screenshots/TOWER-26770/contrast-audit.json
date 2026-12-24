@@ -1,0 +1,30 @@
+{
+  "ticket": "TOWER-26770",
+  "metric": "WCAG contrast of selected Radio.Button label against its actual (alpha-composited) surface in dark theme",
+  "before": {
+    "page": "https://172.21.154.213/#/traffic-visualization (remote env, Eagle 4110.0.22 published)",
+    "color": "rgb(15, 108, 221)",
+    "bgColor": "rgba(99, 173, 255, 0.08)",
+    "border": "rgb(99, 173, 255)",
+    "surface": [
+      40.626,
+      55.286,
+      74.082,
+      1
+    ],
+    "ratio": 2.413964984460703
+  },
+  "after": {
+    "page": "http://localhost:3001/#/network-and-security/virtualServer/layer4 (local Tower preview, injected local Eagle build from this branch)",
+    "color": "rgb(128, 188, 255)",
+    "bgColor": "rgba(99, 173, 255, 0.16)",
+    "border": "rgb(99, 173, 255)",
+    "surface": [
+      36,
+      56.239999999999995,
+      81.12,
+      1
+    ],
+    "ratio": 5.981855862842059
+  }
+}
