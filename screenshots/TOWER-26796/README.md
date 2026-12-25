@@ -33,3 +33,13 @@
 - 本组截图覆盖「backup-island Create backup plan → VM 搜索无结果 → Clear filter」——本次 TOWER-26796 的真实页面复现点。
 - 其它使用 BlankState action 的 Wizard / ImmersiveDialog 场景**未**在这组截图内逐页覆盖；代码层修复是 class 命名（所有 BlankState action 统一生效），建议按 PR 的 Suggested QA Scope 回归。
 - 截图用本地注入的 Eagle `4110.0.24` build（未发布）；消费仓需在正式发版后升级依赖再复核。
+
+## 同一修复覆盖的第二个页面（snapshot-plan-island · TOWER-26429）
+
+用户反馈的 [TOWER-26429 snapshot select volume 截图](../TOWER-26429-snapshot-select-volume-light.png) 是同一根因：`Clear filter` 被拉成竖长矩形（旧 audit: class `... action-button middle ...`）。用上述同一 Eagle 本地 build，在 `snapshot-empty-batch` worktree（TOWER-26755，HEAD `e914a79`）重建 `snapshot-plan-app` 并通过 local-mock-proxy `:4000` 提供后重拍：
+
+| 主题 | 截图 | 实测 |
+|---|---|---|
+| Light | ![](TOWER-26429-snapshot-select-volume-light-after.png) | Button `94.78 × 32 px`，`height: 32px`，`flex: 0 1 auto`，`margin-top: 16px`；class `action-button action-button-middle`；BlankState `medium`，`No matching resources` 18px / 700 / 22px |
+
+路径：`#/snapshot-plans` → Create snapshot plan → 选择 cluster → VM → 搜索 `zzzz-no-such-object`。该页只需要 Eagle 修复（TOWER-26796 / PR #1499）；snapshot-plan-island 的 TOWER-26755 MR 在升级 Eagle 后同样生效。
