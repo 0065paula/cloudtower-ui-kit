@@ -1,0 +1,70 @@
+[
+  {
+    "theme": "light",
+    "buttonText": "Clear filter",
+    "buttonClass": "ant-btn action-button action-button-middle E_4110_0_24_b1wx3t3t E_4110_0_24_l17k1i3n ant-btn-ordinary",
+    "buttonRect": [
+      673.41,
+      888,
+      94.78,
+      32
+    ],
+    "buttonHeight": "32px",
+    "buttonFlex": "0 1 auto",
+    "buttonMarginTop": "16px",
+    "buttonFontSize": "14px",
+    "rootClass": "E_4110_0_24_b1lj76ty medium",
+    "rootRect": [
+      514.8,
+      700,
+      412,
+      366
+    ],
+    "titleText": "No matching virtual machines",
+    "titleFontSize": "18px",
+    "titleFontWeight": "700",
+    "titleRect": [
+      589.64,
+      846,
+      262.3,
+      22
+    ],
+    "cancelHeight": "32px",
+    "url": "http://127.0.0.1:3001/#/backup/plans",
+    "screenshot": "TOWER-26796-clear-filter-light.png"
+  },
+  {
+    "theme": "dark",
+    "buttonText": "Clear filter",
+    "buttonClass": "ant-btn action-button action-button-middle E_4110_0_24_b1wx3t3t E_4110_0_24_l17k1i3n ant-btn-ordinary",
+    "buttonRect": [
+      673.41,
+      888,
+      94.78,
+      32
+    ],
+    "buttonHeight": "32px",
+    "buttonFlex": "0 1 auto",
+    "buttonMarginTop": "16px",
+    "buttonFontSize": "14px",
+    "rootClass": "E_4110_0_24_b1lj76ty medium",
+    "rootRect": [
+      514.8,
+      700,
+      412,
+      366
+    ],
+    "titleText": "No matching virtual machines",
+    "titleFontSize": "18px",
+    "titleFontWeight": "700",
+    "titleRect": [
+      589.64,
+      846,
+      262.3,
+      22
+    ],
+    "cancelHeight": "32px",
+    "url": "http://127.0.0.1:3001/#/backup/plans",
+    "screenshot": "TOWER-26796-clear-filter-dark.png"
+  }
+]
