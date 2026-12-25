@@ -1,0 +1,94 @@
+{
+  "light": {
+    "before": {
+      "className": "title E_4110_0_24_h1mhvdlx",
+      "text": "The backup service has not been associated with a backup repository",
+      "width": 409,
+      "height": 40,
+      "wordBreak": "break-all",
+      "overflowWrap": "normal",
+      "lines": [
+        {
+          "y": 315,
+          "w": 402
+        },
+        {
+          "y": 335,
+          "w": 62
+        }
+      ],
+      "dropdown": {
+        "width": 433,
+        "height": 62
+      }
+    },
+    "after": {
+      "className": "title E_4110_0_24_h1mhvdlx",
+      "text": "The backup service has not been associated with a backup repository",
+      "width": 409,
+      "height": 40,
+      "wordBreak": "normal",
+      "overflowWrap": "break-word",
+      "lines": [
+        {
+          "y": 315,
+          "w": 392
+        },
+        {
+          "y": 335,
+          "w": 67
+        }
+      ],
+      "dropdown": {
+        "width": 433,
+        "height": 62
+      }
+    }
+  },
+  "dark": {
+    "before": {
+      "className": "title E_4110_0_24_h1mhvdlx",
+      "text": "The backup service has not been associated with a backup repository",
+      "width": 409,
+      "height": 40,
+      "wordBreak": "break-all",
+      "overflowWrap": "normal",
+      "lines": [
+        {
+          "y": 315,
+          "w": 402
+        },
+        {
+          "y": 335,
+          "w": 62
+        }
+      ],
+      "dropdown": {
+        "width": 433,
+        "height": 62
+      }
+    },
+    "after": {
+      "className": "title E_4110_0_24_h1mhvdlx",
+      "text": "The backup service has not been associated with a backup repository",
+      "width": 409,
+      "height": 40,
+      "wordBreak": "normal",
+      "overflowWrap": "break-word",
+      "lines": [
+        {
+          "y": 315,
+          "w": 392
+        },
+        {
+          "y": 335,
+          "w": 67
+        }
+      ],
+      "dropdown": {
+        "width": 433,
+        "height": 62
+      }
+    }
+  }
+}
